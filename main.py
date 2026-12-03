@@ -6,8 +6,8 @@ Deterministic, standard library only, no network, no clock, no randomness.
 import os
 
 LINE = (
-    "WARNING: Contents will spend an hour picking something to watch, "
-    "then fall asleep ten minutes in."
+    "WARNING: Contents will insist they are not hungry, "
+    "then eat half your fries."
 )
 
 
